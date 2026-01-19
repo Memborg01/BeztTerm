@@ -24,7 +24,7 @@ function module.set_right_status(window, pane)
   end
 
   local status = wezterm.format({
-    { Foreground = { Color = '#aa44ff' } },
+    { Foreground = { Color = '#bb88dd' } },
     { Text = '  ' .. cwd_name },
     { Foreground = { Color = '#aa44ff' } },
     { Text = ' │ ' },
